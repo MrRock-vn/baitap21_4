@@ -181,3 +181,7 @@ File config/services.php cần có:
     'client_secret' => env('FACEBOOK_CLIENT_SECRET'),
     'redirect' => env('FACEBOOK_REDIRECT_URI'),
 ],
+
+////
+video chạy demo đăng ký đăng nhập 
+ c:\Projects\filament-admin\google_facebook\Đăng nhập Social - Google Chrome 2026-04-21 09-51-02.mp4
